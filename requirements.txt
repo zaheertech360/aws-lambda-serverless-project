@@ -1,1 +1,4 @@
+# Module 05 - AWS Lambda & Serverless
+# No external Python packages required.
+# The json module is included in Python.
 # No external Python packages required.
